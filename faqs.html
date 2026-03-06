@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQs | Ejawdah</title>
+  <meta name="description" content="Frequently asked questions about Ejawdah's automation, HR outsourcing, and IT advisory services." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" type="image/jpg" href="assets/img/tab-logo.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Syne:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="Ejawdah - Home">
+      <img src="assets/img/logo.png" alt="Ejawdah Logo">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="Main navigation">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="services.html" class="nav-link">Services</a>
+      <a href="faqs.html" class="nav-link active" aria-current="page">FAQs</a>
+      <a href="contact.html" class="nav-cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+
+  <section class="faqs-main" aria-labelledby="faqs-heading">
+    <div class="container faqs-layout">
+
+      <!-- LEFT: Accordion -->
+      <div class="faqs-accordion-col">
+        <h2 id="faqs-heading" class="faqs-col-heading">Frequently Asked<br>Questions</h2>
+
+        <div class="faq-list" role="list">
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-1-body" id="faq-1-trigger">
+              <span class="faq-question">How can business process automation benefit my company?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <line x1="9" y1="2" x2="9" y2="16" stroke="currentColor" stroke-width="1.5" class="icon-v"/>
+                  <line x1="2" y1="9" x2="16" y2="9" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-body" id="faq-1-body" role="region" aria-labelledby="faq-1-trigger" hidden>
+              <p>Business process automation reduces manual work, eliminates errors, and streamlines workflows. This saves time, lowers operational costs, and allows your team to focus on higher-value tasks — giving your business a measurable competitive edge.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-2-body" id="faq-2-trigger">
+              <span class="faq-question">What HR functions can be outsourced in IT?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <line x1="9" y1="2" x2="9" y2="16" stroke="currentColor" stroke-width="1.5" class="icon-v"/>
+                  <line x1="2" y1="9" x2="16" y2="9" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-body" id="faq-2-body" role="region" aria-labelledby="faq-2-trigger" hidden>
+              <p>We handle end-to-end HR services for IT companies, including recruitment, onboarding, payroll, compliance, and employee management — so you can access top tech talent without the overhead of a full in-house HR department.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" role="listitem">
+            <button class="faq-trigger" aria-expanded="false" aria-controls="faq-3-body" id="faq-3-trigger">
+              <span class="faq-question">What areas do your IT consultation and advisory services cover?</span>
+              <span class="faq-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                  <line x1="9" y1="2" x2="9" y2="16" stroke="currentColor" stroke-width="1.5" class="icon-v"/>
+                  <line x1="2" y1="9" x2="16" y2="9" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </span>
+            </button>
+            <div class="faq-body" id="faq-3-body" role="region" aria-labelledby="faq-3-trigger" hidden>
+              <p>Our experts provide guidance on IT strategy, infrastructure planning, cybersecurity, digital transformation, and overall technology alignment — ensuring your business stays future-ready and competitive.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="faqs-cta-inline">
+          <p>Still have questions?</p>
+          <a href="contact.html" class="btn-primary">Talk to Us</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Image -->
+      <div class="faqs-image-col">
+        <div class="faqs-img-wrap">
+          <img
+            src="assets/img/faqs-office.jpg"
+            alt="Modern open-plan office interior with natural light and workstations"
+            loading="lazy"
+            class="faqs-img"
+          />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-minimal">
+    <div class="footer-left">
+      <img src="assets/img/logo.png" alt="Ejawdah Logo" class="footer-logo">
+      <span class="copyright">© <span id="year"></span> Ejawdah</span>
+    </div>
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="contact.html">Contact</a>
+      <a href="tel:+20223521262" class="footer-tel">+20 2 2352 1262</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
